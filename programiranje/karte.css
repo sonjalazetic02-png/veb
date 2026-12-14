@@ -1,0 +1,199 @@
+body{
+    background-color: rgb(0, 108, 81);
+    width: 100%;
+    height: 1000px;
+}
+ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(0, 146, 117);
+    margin-top: 0px;
+}
+
+li{
+    padding: 25px 70px 25px;
+    margin-left: 25px;
+    margin-right: 25px;
+    font-size: 30px;
+    font-weight: 200;
+    color: white;
+     transition: padding-top 1s,
+      padding-bottom 1s,
+      padding-left 1s,
+      padding-right 1s;
+}
+
+li:nth-child(3) {
+  background-color: rgb(0, 195, 156);
+}
+
+li:hover{
+    background-color: rgb(0, 195, 156); 
+    padding: 30px 95px 30px;
+    margin-left: 0px;
+    margin-right: 0px;
+}
+
+li:active {
+    background-color: rgb(3, 200, 170);
+}
+
+li a{
+    text-decoration: none;
+    color: white;
+}
+
+@media screen and (max-width: 900px) {
+
+    li {
+        padding: 20px 30px;
+        margin: 0;
+        font-size: 24px;
+    }
+
+    li:hover {
+        padding: 23px 35px;
+        margin: 0;
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    ul {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    li {
+        text-align: center;
+        padding: 15px;
+        margin: 0;
+        font-size: 20px;
+    }
+
+    li:hover {
+        padding: 18px;
+        margin: 0;
+    }
+
+}
+
+
+.karte {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 50px;
+     font-family: "Anonymous Pro", monospace;
+  font-weight: 400;
+  font-style: normal;
+  background-color: rgb(0, 68, 51);
+    
+}
+
+.jednodnevna{
+border: 5px solid rgb(188, 255, 19);
+background-color: rgb(202, 254, 72);
+color: rgb(33, 102, 0);
+border-radius: 15px;
+padding: 50px;
+margin: 30px;
+font-size: 30px;
+font-weight: bold;
+overflow: hidden;
+height: 100px;
+transition: height 0.4s ease;
+cursor: pointer;
+text-align: center;
+}
+
+.trodnevna{
+border: 5px solid rgb(234, 103, 101);
+background-color: rgb(249, 141, 139);
+color: rgb(137, 0, 0);
+border-radius: 15px;
+padding: 50px;
+margin: 30px;
+font-size: 30px;
+font-weight: bold;
+overflow: hidden;
+height: 100px;
+transition: height 0.4s ease;
+cursor: pointer;
+text-align: center;
+}
+
+.kamp{
+border: 5px solid rgb(146, 0, 151);
+background-color: rgb(78, 2, 80);
+color: rgb(252, 213, 255);
+border-radius: 15px;
+padding: 50px;
+margin: 30px;
+font-size: 30px;
+font-weight: bold;
+overflow: hidden;
+height: 100px;
+transition: height 0.4s ease;
+cursor: pointer;
+text-align: center;
+}
+
+.jednodnevna:hover{
+    height: 150px;
+}
+
+.trodnevna:hover{
+    height: 150px;
+}
+
+.kamp:hover{
+    height: 150px;
+}
+
+.opis {
+    font-size: 18px;
+    font-weight: normal;
+    opacity: 0;
+    transition: opacity 0.4s;
+    margin-top: 30px;
+}
+
+.jednodnevna:hover .opis,
+.trodnevna:hover .opis,
+.kamp:hover .opis {
+    opacity: 1;
+}
+
+.forma {
+    border: 5px solid rgb(204, 97, 218);
+    margin: 30px;
+    background-color: rgb(193, 142, 200);
+    border-radius: 15px;
+    padding: 30px;
+    color:rgb(51, 0, 53) ;
+     font-family: "Anonymous Pro", monospace;
+  font-weight: 600;
+  font-style: normal;
+}
+
+label{
+    font-size: 27px
+}
+
+input{
+    height: 30px
+}
+
+button{
+    height: 30px;
+    border: 5px solid rgb(147, 0, 167);
+    border-radius: 5px;
+    padding: 3px 10px 10px 10px;
+    background-color:rgb(225, 174, 232) ;
+    color: rgb(51, 0, 53);
+  
+
+}
