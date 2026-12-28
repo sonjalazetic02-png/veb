@@ -1,0 +1,173 @@
+body{
+    background-color: rgb(0, 108, 81);
+    width: 100%;
+    height: 1000px;
+}
+ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(0, 146, 117);
+    margin-top: 0px;
+}
+
+li{
+    padding: 25px 70px 25px;
+    margin-left: 25px;
+    margin-right: 25px;
+    font-size: 30px;
+    font-weight: 200;
+    color: white;
+     transition: padding-top 1s,
+      padding-bottom 1s,
+      padding-left 1s,
+      padding-right 1s;
+}
+
+li:nth-child(2) {
+  background-color: rgb(0, 195, 156);
+}
+
+li:hover{
+    background-color: rgb(0, 195, 156); 
+    padding: 30px 95px 30px;
+    margin-left: 0px;
+    margin-right: 0px;
+}
+
+li:active {
+    background-color: rgb(3, 200, 170);
+}
+
+li a{
+    text-decoration: none;
+    color: white;
+}
+
+@media screen and (max-width: 900px) {
+
+    li {
+        padding: 20px 30px;
+        margin: 0;
+        font-size: 24px;
+    }
+
+    li:hover {
+        padding: 23px 35px;
+        margin: 0;
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    ul {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    li {
+        text-align: center;
+        padding: 15px;
+        margin: 0;
+        font-size: 20px;
+    }
+
+    li:hover {
+        padding: 18px;
+        margin: 0;
+    }
+
+}
+
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  column-gap: 40px;
+  row-gap: 20px;
+  margin:50px;
+  background-color: rgb(1, 143, 107);
+  padding: 20px;
+  border-radius: 50px;
+}
+
+.dan {
+  background-color: rgb(139, 0, 83);
+  color:white;
+  padding: 15px;
+  border: 5px solid rgb(130, 0, 91);
+  border-radius: 15px;
+  text-align: center;
+  font-size: 28px;
+  font-family: "Anonymous Pro", monospace;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.coctaok {
+  background-color: rgb(193, 142, 200);
+  color:white;
+  padding: 15px;
+  border: 5px solid rgb(175, 96, 185);
+  border-radius: 15px;
+  text-align: center;
+  font-size: 28px;
+  font-family: "Anonymous Pro", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+.cocta{
+    font-weight: 900;
+}
+
+.oksummer{
+    background-color: rgb(252, 169, 36);
+  color:white;
+  padding: 15px;
+  border: 5px solid rgb(255, 157, 0);
+  border-radius: 15px;
+  text-align: center;
+  font-size: 28px;
+  font-family: "Anonymous Pro", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.summer {
+    font-weight: 900;
+}
+
+.mastercard{
+  background-color: rgb(249, 141, 139);
+  color:white;
+  padding: 15px;
+  border: 5px solid rgb(234, 103, 101);
+  border-radius: 15px;
+  text-align: center;   
+  font-size: 28px;
+  font-family: "Anonymous Pro", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.master{
+    font-weight: 900;
+}
+
+.after {
+  background-color: rgb(78, 2, 80);
+  color:white;
+  padding: 15px;
+  border: 5px solid rgb(146, 0, 151);
+  border-radius: 15px;
+  text-align: center;  
+  font-size: 28px;
+  font-family: "Anonymous Pro", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.afterok{
+    font-weight: 900;
+}
